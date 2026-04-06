@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff7043">
+  <title>QuickRecipe Finder</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="images/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <header class="header">
+    <h1>QuickRecipe Finder</h1>
+    <p>Find recipes with ingredients you already have.</p>
+    <div class="header-install">
+      <button id="install-app-btn" type="button">Install App</button>
+      <p id="install-message" class="status header-status"></p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search-panel">
+      <div class="section-title-row">
+        <h2>Search Recipes</h2>
+      </div>
+      <form id="search-form" class="search-form" autocomplete="off">
+        <label for="ingredient-input">Search by ingredient</label>
+        <div class="search-row">
+          <input
+            id="ingredient-input"
+            name="ingredient"
+            type="text"
+            placeholder="e.g., chicken, tomato, onion"
+            required
+          >
+          <button type="submit">Search</button>
+        </div>
+      </form>
+      <p id="status-message" class="status"></p>
+    </section>
+
+    <section>
+      <div class="section-title-row">
+        <h2>Results</h2>
+      </div>
+      <div id="results-grid" class="recipe-grid"></div>
+    </section>
+
+    <section>
+      <div class="section-title-row">
+        <h2>Favorite Recipes</h2>
+      </div>
+      <div id="favorites-grid" class="recipe-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
